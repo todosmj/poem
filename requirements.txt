@@ -1,0 +1,6 @@
+-e .
+streamlit
+langchain
+langchain-openai
+langchain-core
+# connectModel에서 쓰는 패키지들 추가 (예: langchain-openai, python-dotenv 등)
