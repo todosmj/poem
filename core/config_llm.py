@@ -1,11 +1,11 @@
-from dotenv import load_dotenv
+#from dotenv import load_dotenv
 import os
 from langchain.chat_models import init_chat_model
 
 
 
 def get_api_key():
-  load_dotenv()
+  #load_dotenv()
   return os.getenv("OPENAI_API_KEY")
 
 def connectModel():
