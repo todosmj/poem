@@ -65,7 +65,7 @@ def format_docs(docs):
 
 #체인
 rag_chain = (
-  {'context': retriever_form_llm, 'question': RunnablePassthrough()} #실행시 입력값(질문)을 그대로 사용
+  {'context': retriever_form_llm | format_docs, 'question': RunnablePassthrough()} #실행시 입력값(질문)을 그대로 사용
   | prompt
   | llm
   | StrOutputParser()
