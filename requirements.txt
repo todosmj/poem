@@ -7,3 +7,9 @@ langchain-core
 python-dotenv
 langchain-community
 pypdf
+langsmith
+chromadb
+langchain-text-splitters
+langchain-chroma
+langchain-classic
+pysqlite3-binary
