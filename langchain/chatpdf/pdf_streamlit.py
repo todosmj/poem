@@ -1,7 +1,11 @@
 # 배포시 에는 Chroma 대신 sqlite3를 사용하도록 함
-__import__('pysqlite3')
-import sys
-sys.modules['sqlite3'] = sys.modules.pop('pysqlite3')
+try:
+    __import__("pysqlite3")
+    import sys
+
+    sys.modules["sqlite3"] = sys.modules.pop("pysqlite3")
+except ImportError:
+    pass
 
 
 import streamlit as st
